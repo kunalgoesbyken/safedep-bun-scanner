@@ -21,7 +21,7 @@ Then in `bunfig.toml`:
 scanner = "safedep-bun-scanner"
 ```
 
-Every `bun install` and `bun add` in the project now goes through it, for everyone who works on the repo, with nothing else to install.
+Every `bun install` and `bun add` in the project on your machine now goes through it. For teammates and CI to get it from a fresh clone it has to come from npm, see [Limits](#limits).
 
 To see it block something, `bun add safedep-test-pkg@0.1.3`. That is SafeDep's own harmless package, flagged on purpose for testing.
 
